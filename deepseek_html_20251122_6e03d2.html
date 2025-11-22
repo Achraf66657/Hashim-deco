@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط التواصل الاجتماعي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: white;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        h1 {
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .description {
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        
+        .icons-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .icon-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            transition: all 0.3s ease;
+            width: 100px;
+        }
+        
+        .icon-link:hover {
+            transform: translateY(-10px);
+        }
+        
+        .icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .facebook {
+            background: linear-gradient(135deg, #3b5998, #4c70ba);
+        }
+        
+        .whatsapp {
+            background: linear-gradient(135deg, #25d366, #2fd671);
+        }
+        
+        .location {
+            background: linear-gradient(135deg, #ea4335, #f5655b);
+        }
+        
+        .icon-link:hover .icon {
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .label {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 500px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .icons-container {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>تواصل معنا</h1>
+        <p class="description">يمكنك التواصل معنا عبر منصات التواصل الاجتماعي أو زيارة موقعنا</p>
+        
+        <div class="icons-container">
+            <a href="https://www.facebook.com/share/1D8nZN2NEj/" target="_blank" class="icon-link">
+                <div class="icon facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+                <span class="label">فيسبوك</span>
+            </a>
+            
+            <a href="https://wa.me/213670818492" target="_blank" class="icon-link">
+                <div class="icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <span class="label">واتساب</span>
+            </a>
+            
+            <a href="https://www.google.com/maps/search/?api=1&query=VQHG%2BQCM%20Sidi%20Aissa" target="_blank" class="icon-link">
+                <div class="icon location">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <span class="label">موقعنا</span>
+            </a>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>جميع الحقوق محفوظة © 2023</p>
+    </div>
+
+    <script>
+        // إضافة تأثيرات تفاعلية بسيطة
+        document.addEventListener('DOMContentLoaded', function() {
+            const icons = document.querySelectorAll('.icon-link');
+            
+            icons.forEach(icon => {
+                icon.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px)';
+                });
+                
+                icon.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // إضافة تأثيرات النقر
+            icons.forEach(icon => {
+                icon.addEventListener('click', function(e) {
+                    // تأثير النقر
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'translateY(-10px)';
+                    }, 150);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
